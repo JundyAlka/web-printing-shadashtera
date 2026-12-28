@@ -1,0 +1,38 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 2,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "1200px",
+      "wideSize": "1400px"
+    },
+    "color": {
+      "defaultPalette": false,
+      "palette": [
+        { "name": "Surface Paper", "slug": "surface-paper", "color": "#F6F7FC" },
+        { "name": "Pure White", "slug": "pure-white", "color": "#FFFFFF" },
+        { "name": "Electric Indigo", "slug": "electric-indigo", "color": "#5B4CFF" },
+        { "name": "Indigo Deep", "slug": "indigo-deep", "color": "#4738E6" },
+        { "name": "Obsidian Dark", "slug": "obsidian-dark", "color": "#17181E" },
+        { "name": "Obsidian Card", "slug": "obsidian-card", "color": "#20222B" },
+        { "name": "Mint Aura", "slug": "mint-aura", "color": "#6EE7B7" },
+        { "name": "Lavender Aura", "slug": "lavender-aura", "color": "#A5B4FC" }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif",
+          "name": "Plus Jakarta Sans",
+          "slug": "heading"
+        },
+        {
+          "fontFamily": "'Inter', -apple-system, BlinkMacSystemFont, sans-serif",
+          "name": "Inter",
+          "slug": "body"
+        }
+      ]
+    }
+  }
+}

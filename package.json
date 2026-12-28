@@ -1,0 +1,15 @@
+{
+  "name": "shadastera-web",
+  "version": "1.0.0",
+  "description": "Shadastera Stationary - Modern ATK & Digital Printing Web Preview",
+  "scripts": {
+    "dev": "vite --host --port 3000",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node tests/e2e-security-suite.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.1",
+    "vite": "^6.0.0"
+  }
+}

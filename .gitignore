@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output (rebuilt on deploy via npm run build)
+dist/
+
+# Local environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.db
+*.sqlite*
+
+# Agent & editor metadata
+.agents/
+.claude/
+.vscode/
+.idea/
+skills-lock.json
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log
+*.local
+npm-debug.log*
+pnpm-debug.log*
